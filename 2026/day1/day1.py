@@ -11,4 +11,10 @@ with open(input) as inp:
         else:
             ids_count[line] += 1
 
-    print(sorted(ids_count.items(), key=lambda x:x[1], reverse=True))
+    ids_list=(sorted(ids_count.items(), key=lambda x:x[1], reverse=True))
+    
+    result=1
+    for i in ids_list[-3:]:
+        result *= int(i[0])
+
+    print(result)
