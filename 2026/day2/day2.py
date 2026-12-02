@@ -11,7 +11,7 @@ with open(inpt) as code:
         d = waypoints[code[n+1]] - waypoints[code[n]]
         if d <= 0:
             d = d+6
-    tot_distance += d
+        tot_distance += d
 
 
 print(tot_distance)
